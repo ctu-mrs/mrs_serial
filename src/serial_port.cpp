@@ -60,7 +60,7 @@ namespace serial_port {
         struct termios newtio{};
         bzero(&newtio, sizeof(newtio));  // clear struct for new port settings
 
-        uint16_t baudrate_set;
+        speed_t baudrate_set;
         switch (baudrate) {
             case 9600: {
                 baudrate_set = B9600;
